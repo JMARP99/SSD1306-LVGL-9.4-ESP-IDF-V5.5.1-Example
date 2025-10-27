@@ -195,7 +195,8 @@ void ui_test(void)
     lv_obj_set_width(label, 128);
     lv_obj_center(label);
     lv_label_set_long_mode(label, LV_LABEL_LONG_MODE_SCROLL_CIRCULAR);
-    lv_label_set_text(label, "Hello Darshan from Bengaluru, Karnataka, India. It works");
+    lv_label_set_text(label, "Hi everyone, LVGL is working correctly on monochrome displays. I'm using "
+                        "Full Mode Render");
     lv_obj_add_style(label, &label_style, LV_STATE_DEFAULT);
 }
 
