@@ -1,0 +1,32 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\ADMIN\\esp\\v5.5.1\\esp-idf",
+  "idf.pythonInstallPath": "c:\\espressif-visual-studio\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM5",
+  "idf.toolsPathWin": "c:\\espressif-visual-studio",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "c:\\espressif-visual-studio\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=c:\\espressif-visual-studio\\tools\\riscv32-esp-elf\\esp-14.2.0_20241119\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "files.associations": {
+    "i2c.h": "c",
+    "esp_log.h": "c",
+    "ssd1306.h": "c",
+    "esp_lcd_panel_ssd1306.h": "c",
+    "esp_lcd_panel_vendor.h": "c",
+    "i2c_master.h": "c",
+    "esp_lcd_panel_interface.h": "c",
+    "esp_lcd_io_i2c.h": "c",
+    "esp_timer.h": "c",
+    "esp_lcd_panel_io.h": "c"
+  },
+  "idf.flashType": "UART"
+}
